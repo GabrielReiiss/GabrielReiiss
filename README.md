@@ -100,7 +100,7 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 <p align="center">
   <a href="https://github.com/GabrielReiiss">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs?username=GabrielReiiss&layout=compact&theme=tokyonight&title_color=3b82f6&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens+mais+usadas&langs_count=8" alt="Linguagens mais usadas" />
+    <img width="49%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/output/top-langs.svg" alt="Linguagens mais usadas" />
   </a>
   <a href="https://github.com/GabrielReiiss">
     <img width="49%" src="https://streak-stats.demolab.com/?user=GabrielReiiss&theme=tokyonight&ring=04378a&fire=04378a&currStreakLabel=3b82f6&hide_border=false&border_radius=4.5&locale=pt_BR&card_width=466&card_height=194" alt="Sequência de contribuições" />

@@ -46,6 +46,16 @@ jobs:
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Gerar o card de linguagens mais usadas
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&title_color=3b82f6&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
+          path: dist/top-langs.svg
+          # STATS_TOKEN: token pessoal que inclui os repositórios privados.
+          # Sem ele, a action usa o token padrão e conta só os repositórios públicos.
+          token: ${{ secrets.STATS_TOKEN }}
+
       - name: Publicar as imagens na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
