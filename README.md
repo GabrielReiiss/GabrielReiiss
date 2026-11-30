@@ -23,7 +23,7 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 <div align="center">
   <a href="mailto:reislebron@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Gmail-04378a?style=for-the-badge&logo=gmail&logoColor=fff"></a>
-  <a href="https://www.linkedin.com/in/gabriel-reis-725908345/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-04378a?style=for-the-badge&logo=linkedin&logoColor=fff"></a>
+  <a href="https://www.linkedin.com/in/gabriel-reis-725908345/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-04378a?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+"></a>
 </div>
 
 ---
