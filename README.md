@@ -41,7 +41,7 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <img src="assets/ajunta.gif" alt="Demonstração do Ajunta" width="100%">
       <h3>🎨 Ajunta</h3>
       <p>Rede social para artistas de Contagem - MG, conectando talentos, recrutadores e público.</p>
@@ -50,7 +50,7 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
         <code>PostgreSQL</code> <code>RabbitMQ</code> <code>Docker</code> <code>AWS</code>
       </p>
     </td>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <img src="assets/autocustoms.gif" alt="Demonstração do AutoCustoms" width="100%">
       <h3>🚗 AutoCustoms</h3>
       <p>Plataforma B2B2C que conecta clientes a serviços automotivos e oferece gestão modular para lojistas.</p>
@@ -64,12 +64,34 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 ### Outros projetos
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**Portfolio**](https://github.com/GabrielReiiss/Portfolio) | Site de portfólio profissional responsivo, com linha do tempo de projetos e formulário de contato. [🔗 Ver online](https://portfolio-projeto-1-lab-desenvolvim-sable.vercel.app/) | Angular · ASP.NET |
-| [**CarAlbum**](https://github.com/GabrielReiiss/CarAlbum) | Aplicação full stack para catalogar carros em um álbum. | Next.js · TypeScript · Spring Boot |
-| [**SistemaRestaurante**](https://github.com/GabrielReiiss/SistemaRestaurante) | Gestão de restaurante: estoque, vendas, pagamentos e financeiro, com processos modelados. | JavaScript |
-| [**sistema-gestao-olimpiadas**](https://github.com/GabrielReiiss/sistema-gestao-olimpiadas) | Modelagem de um sistema de gestão de competições olímpicas, com histórias de usuário e diagramas. | UML |
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/Logo-RocaTech.png" alt="Logo do RocaTech" width="100%">
+      <h3>🐄 RoçaTech</h3>
+      <p>Plataforma web de gestão de fazendas de pecuária, que reúne corte, leite e reprodução em um só lugar, do brinco à previsão de parto.</p>
+      <p>
+        <code>React</code> <code>Node.js</code> <code>Prisma</code> <code>MongoDB</code> <code>Docker</code>
+      </p>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/Banner-Lagzilla.gif" alt="Banner do Lagzilla" width="100%">
+      <h3>🦖 Lagzilla</h3>
+      <p>Bot de Discord da comunidade Tropa da Jogatina, com boas-vindas automáticas, cargos e comandos slash. Roda 24/7 em um celular Android.</p>
+      <p>
+        <code>JavaScript</code> <code>Node.js</code> <code>discord.js</code> <code>PM2</code> <code>Termux</code>
+      </p>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/Logo-CarAlbum.png" alt="Logo do CarAlbum" width="100%">
+      <h3>📸 CarAlbum</h3>
+      <p>Aplicação full stack para catalogar carros em um álbum digital, com cadastro, fotos e detalhes de cada modelo.</p>
+      <p>
+        <code>Next.js</code> <code>TypeScript</code> <code>Java</code> <code>Spring Boot</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
