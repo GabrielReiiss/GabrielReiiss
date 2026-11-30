@@ -21,9 +21,10 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 ### Fale comigo
 
-<a href="mailto:reislebron@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Gmail-04378a?style=for-the-badge&logo=gmail&logoColor=fff"></a>
-<a href="https://www.linkedin.com/in/gabriel-reis-725908345/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-04378a?style=for-the-badge&logo=linkedin&logoColor=fff"></a>
-<a href="https://portfolio-projeto-1-lab-desenvolvim-sable.vercel.app/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Portfólio-04378a?style=for-the-badge&logo=vercel&logoColor=fff"></a>
+<div align="center">
+  <a href="mailto:reislebron@gmail.com" style="text-decoration: none;"><img src="https://img.shields.io/badge/-Gmail-04378a?style=for-the-badge&logo=gmail&logoColor=fff"></a>
+  <a href="https://www.linkedin.com/in/gabriel-reis-725908345/" style="text-decoration: none;"><img src="https://img.shields.io/badge/-LinkedIn-04378a?style=for-the-badge&logo=linkedin&logoColor=fff"></a>
+</div>
 
 ---
 
