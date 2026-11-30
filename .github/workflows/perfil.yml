@@ -50,8 +50,11 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&title_color=3b82f6&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&title_color=3b82f6&hide_border=false&border_radius=4.5&card_width=466&locale=pt-br&custom_title=Linguagens%20mais%20usadas&langs_count=8&exclude_repo=LZ-Evolved,BarberTrabalhoCodeReview
           path: dist/top-langs.svg
+          # Se o token vencer, o workflow falha e o GitHub avisa por e-mail;
+          # o perfil continua mostrando o último card que funcionou.
+          fail_on_error: "true"
           # STATS_TOKEN: token pessoal que inclui os repositórios privados.
           # Sem ele, a action usa o token padrão e conta só os repositórios públicos.
           token: ${{ secrets.STATS_TOKEN }}
