@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-escuro.gif">
-  <img width="100%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-claro.gif" alt="">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-escuro.gif">
+    <img width="100%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-claro.gif" alt="">
+  </picture>
+</p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=3b82f6&size=35&center=true&vCenter=true&width=1000&lines=Olá,+eu+sou+o+Gabriel+Reis;Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack;Java+%2F+Node.js+%2F+React+%2F+MongoDB;Sempre+aprendendo+algo+novo)](https://git.io/typing-svg)
 
