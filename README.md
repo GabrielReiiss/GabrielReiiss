@@ -1,4 +1,7 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=04378a&height=120&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-escuro.gif">
+  <img width="100%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-claro.gif" alt="">
+</picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=3b82f6&size=35&center=true&vCenter=true&width=1000&lines=Olá,+eu+sou+o+Gabriel+Reis;Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack;Java+%2F+Node.js+%2F+React+%2F+MongoDB;Sempre+aprendendo+algo+novo)](https://git.io/typing-svg)
 
@@ -133,4 +136,7 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
   <img src="https://komarev.com/ghpvc/?username=GabrielReiiss&color=04378a&label=Visitas+no+perfil" alt="Visitas no perfil" />
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=04378a&height=120&section=footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-escuro.gif">
+  <img width="100%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-claro.gif" alt="">
+</picture>
