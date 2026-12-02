@@ -134,9 +134,9 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 
 <br>
 
-<div align="center">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=GabrielReiiss&color=04378a&label=Visitas+no+perfil" alt="Visitas no perfil" />
-</div>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/raio-escuro.gif">
