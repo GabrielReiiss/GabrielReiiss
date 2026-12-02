@@ -7,8 +7,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?color=3b82f6&size=35&center=true&vCenter=true&width=1000&lines=Olá,+eu+sou+o+Gabriel+Reis;Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack;Java+%2F+Node.js+%2F+React+%2F+MongoDB;Sempre+aprendendo+algo+novo)](https://git.io/typing-svg)
 
-[![Gráfico de atividade do Gabriel Reis](https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/output/activity-graph.svg)](https://github.com/GabrielReiiss/)
-
 <div align="center">
   <h1>
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Bem-vindo ao meu perfil!
@@ -112,6 +110,8 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
   </a>
 </p>
 
+[![Gráfico de atividade do Gabriel Reis](https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/output/activity-graph.svg)](https://github.com/GabrielReiiss/)
+
 ---
 
 ## 🛠 &nbsp;Tecnologias
@@ -133,6 +133,13 @@ Sou estudante de Engenharia de Software em Belo Horizonte – MG e gosto de cons
 [![Ferramentas e Versionamento](https://skillicons.dev/icons?i=git,github)](https://github.com/GabrielReiiss)
 
 <br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/nome-escuro.svg">
+    <img width="60%" src="https://raw.githubusercontent.com/GabrielReiiss/GabrielReiiss/main/assets/nome-claro.svg" alt="Gabriel Reis">
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=GabrielReiiss&color=04378a&label=Visitas+no+perfil" alt="Visitas no perfil" />
